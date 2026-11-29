@@ -205,3 +205,44 @@ footer {
             90.00% 99.77%, 92.00% 99.39%, 94.00% 98.86%, 96.00% 98.26%, 98.00% 97.64%,
             100.00% 97.09%);
 }
+
+
+
+.timeline {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* The actual timeline (the vertical ruler) */
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    background-color: rgb(195, 198, 201);
+    top: 0;
+    bottom: 0;
+    right: 90%;
+    margin-left: -3px;
+}
+
+.facts_container {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+    left: 10%;
+}
+
+.facts_container::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    left: -16px;
+    background-color: rgb(181, 255, 243);
+    border: 4px solid #1a9f96;
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+}
