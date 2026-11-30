@@ -157,24 +157,26 @@
 
     </a>
 </div>
-        <div class="col-6 col-md-6">
-            <div class="card h-100">
-                <img src="images/frigatebird.jpg"
-                     class="card-img-top"
-                     alt="Frigatebird">
-                <div class="card-body">
-                    <h5 class="card-title">Frigatebird</h5>
-                    <p class="card-text">
-                        A remarkable seabird recognised by its long wings
-                        and ability to soar above the ocean.
-                    </p>
-                </div>
-            </div>
+      <div class="col-6 col-md-6">
+    <a href="#"
+       class="card h-100 text-decoration-none text-reset"
+       data-bs-toggle="modal"
+       data-bs-target="#frigatebirdModal">
+
+        <img src="images/frigatebird.jpg"
+             class="card-img-top"
+             alt="Frigatebird">
+
+        <div class="card-body">
+            <h5 class="card-title">Frigatebird</h5>
+            <p class="card-text">
+                A remarkable seabird recognised by its long wings
+                and ability to soar above the ocean.
+            </p>
         </div>
 
-    </div>
-
-
+    </a>
+</div>
 
 
 </section>
@@ -435,6 +437,64 @@
     </div>
 </div>
 
+<!-- Frigatebird Pop-up -->
+<div class="modal fade" id="frigatebirdModal" tabindex="-1"
+     aria-labelledby="frigatebirdModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="frigatebirdModalLabel">
+                    Frigatebird
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <img src="images/habitat-frigatebird.jpg"
+                     class="img-fluid rounded mb-3"
+                     alt="Frigatebird">
+
+                <h5>About the Species</h5>
+                <p>
+                    Frigatebirds are large seabirds recognised by
+                    their long wings, forked tails and remarkable
+                    ability to soar for long periods without landing.
+                    Males of some species have a bright red throat
+                    pouch which they inflate during courtship.
+                </p>
+
+                <h5>Habitat</h5>
+                <p>
+                    Frigatebirds inhabit tropical and subtropical
+                    oceans. They often nest in colonies on remote
+                    islands, building their nests in trees or shrubs.
+                </p>
+
+                <h5>Diet</h5>
+                <p>
+                    They feed mainly on fish and squid caught near
+                    the ocean surface. Some frigatebirds also steal
+                    food from other seabirds in mid-air.
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
     <script src="js/script.js"></script>
