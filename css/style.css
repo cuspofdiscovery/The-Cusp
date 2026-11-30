@@ -312,42 +312,50 @@ section h2 {
 }
 
 /* Biodiversity Species Pop-ups */
-#redBoobyModal .modal-dialog {
+
+.modal {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 1060;
+    overflow-y: auto;
+}
+
+.modal .modal-dialog {
     max-width: 520px;
     margin: 1.5rem auto;
 }
 
-#redBoobyModal .modal-content {
+.modal .modal-content {
     border: none;
     border-radius: 14px;
     overflow: hidden;
 }
 
-#redBoobyModal .modal-header {
+.modal .modal-header {
     background-color: #2ee6c5;
     border-bottom: none;
 }
 
-#redBoobyModal .modal-title {
+.modal .modal-title {
     font-family: 'Mystery Quest', cursive;
 }
 
-#redBoobyModal .modal-body {
+.modal .modal-body {
     padding: 20px;
 }
 
-#redBoobyModal .modal-body img {
+.modal .modal-body img {
     width: 100%;
     height: 287px;
     object-fit: cover;
     border-radius: 10px;
 }
 
-#redBoobyModal .modal-body h5 {
+.modal .modal-body h5 {
     margin-top: 15px;
     font-weight: bold;
 }
 
-#redBoobyModal .modal-footer {
+.modal .modal-footer {
     border-top: none;
 }

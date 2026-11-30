@@ -117,21 +117,26 @@
 
 
 
-        <div class="col-6 col-md-6">
-            <div class="card h-100">
-                <img src="images/masked-booby.jpg"
-                     class="card-img-top"
-                     alt="Masked booby">
-                <div class="card-body">
-                    <h5 class="card-title">Masked Booby</h5>
-                    <p class="card-text">
-                        A large seabird that nests on tropical islands
-                        and dives into the ocean to catch fish.
-                    </p>
-                </div>
-            </div>
+       <div class="col-6 col-md-6">
+    <a href="#"
+       class="card h-100 text-decoration-none text-reset"
+       data-bs-toggle="modal"
+       data-bs-target="#maskedBoobyModal">
+
+        <img src="images/masked-booby.jpg"
+             class="card-img-top"
+             alt="Masked booby">
+
+        <div class="card-body">
+            <h5 class="card-title">Masked Booby</h5>
+            <p class="card-text">
+                A large seabird that nests on tropical islands
+                and dives into the ocean to catch fish.
+            </p>
         </div>
 
+    </a>
+</div>
         <div class="col-6 col-md-6">
             <div class="card h-100">
                 <img src="images/hermit-crab.jpg"
@@ -311,7 +316,61 @@
         </div>
     </div>
 </div>
+<!-- Masked Booby Pop-up -->
+<div class="modal fade" id="maskedBoobyModal" tabindex="-1"
+     aria-labelledby="maskedBoobyModalLabel" aria-hidden="true">
 
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="maskedBoobyModalLabel">
+                    Masked Booby
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <img src="images/masked-booby.jpg"
+                     class="img-fluid rounded mb-3"
+                     alt="Masked booby">
+
+                <h5>About the Species</h5>
+                <p>
+                    The masked booby is a large seabird with a
+                    distinctive dark mask around its eyes. It is
+                    an excellent diver and spends much of its life
+                    flying over tropical oceans.
+                </p>
+
+                <h5>Habitat</h5>
+                <p>
+                    Masked boobies nest on tropical and subtropical
+                    islands, often choosing open ground near the coast.
+                </p>
+
+                <h5>Diet</h5>
+                <p>
+                    They feed mainly on fish and squid, which they
+                    catch by diving into the sea.
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
 
    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
