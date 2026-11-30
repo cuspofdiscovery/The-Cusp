@@ -274,26 +274,80 @@ section h2 {
 }
 
 /* Species Profile Page */
-
 .species-profile {
-    max-width: 850px;
-    padding: 20px;
-    border: 1px solid #b5b5b5;
-    border-radius: 12px;
+    max-width: 760px;
+    padding: 25px;
+    margin: 0 auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
 }
 
 .species-profile img {
     width: 100%;
-    height: auto;
-    max-height: 420px;
+    height: 280px;
     object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
 }
 
-.species-profile h1,
+.species-profile h1 {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
 .species-profile h2 {
-    margin-bottom: 15px;
+    margin-top: 25px;
+    margin-bottom: 12px;
 }
 
-.species-profile p {
+.species-profile p,
+.species-profile li {
     line-height: 1.7;
+}
+
+.species-profile ul {
+    padding-left: 22px;
+}
+
+/* Biodiversity Species Pop-ups */
+#redBoobyModal .modal-dialog {
+    max-width: 520px;
+    margin: 1.5rem auto;
+}
+
+#redBoobyModal .modal-content {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+#redBoobyModal .modal-header {
+    background-color: #2ee6c5;
+    border-bottom: none;
+}
+
+#redBoobyModal .modal-title {
+    font-family: 'Mystery Quest', cursive;
+}
+
+#redBoobyModal .modal-body {
+    padding: 20px;
+}
+
+#redBoobyModal .modal-body img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#redBoobyModal .modal-body h5 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#redBoobyModal .modal-footer {
+    border-top: none;
 }

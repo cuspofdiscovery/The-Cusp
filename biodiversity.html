@@ -92,20 +92,30 @@
 
     <div class="row g-4">
 
-        <div class="col-6 col-md-6">
-            <div class="card h-100">
-                <img src="images/red-footed-booby.jpg"
-                     class="card-img-top"
-                     alt="Red-footed booby">
-                <div class="card-body">
-                    <h5 class="card-title">Red-footed Booby</h5>
-                    <p class="card-text">
-                        A seabird known for its distinctive red feet
-                        and ability to travel long distances over the ocean.
-                    </p>
-                </div>
-            </div>
+      
+
+<div class="col-6 col-md-6">
+    <a href="#"
+       class="card h-100 text-decoration-none text-reset"
+       data-bs-toggle="modal"
+       data-bs-target="#redBoobyModal">
+
+        <img src="images/red-footed-booby.jpg"
+             class="card-img-top"
+             alt="Red-footed booby">
+
+        <div class="card-body">
+            <h5 class="card-title">Red-footed Booby</h5>
+            <p class="card-text">
+                A seabird known for its distinctive red feet
+                and ability to travel long distances over the ocean.
+            </p>
         </div>
+
+    </a>
+</div>
+
+
 
         <div class="col-6 col-md-6">
             <div class="card h-100">
@@ -153,6 +163,10 @@
         </div>
 
     </div>
+
+
+
+
 </section>
 
 
@@ -225,6 +239,7 @@
     </div>
 </section>
 
+
 <footer class="py-4 mt-4">
     <ul class="nav justify-content-center pb-3 mb-3 border-bottom">
         <li class="nav-item"><a href="index.html" class="nav-link px-2 text-muted">Home</a></li>
@@ -237,6 +252,66 @@
 </footer>
     
     
+<!-- Red-footed Booby Pop-up -->
+<div class="modal fade" id="redBoobyModal" tabindex="-1"
+     aria-labelledby="redBoobyModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="redBoobyModalLabel">
+                    Red-footed Booby
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <img src="images/red-footed-booby.jpg"
+                     class="img-fluid rounded mb-3"
+                     alt="Red-footed booby">
+
+                <h5>About the Species</h5>
+
+                <p>
+                    The red-footed booby is a tropical seabird
+                    recognised by its bright red feet, long wings
+                    and streamlined body. It spends much of its
+                    time flying over the ocean in search of food.
+                </p>
+
+                <h5>Habitat</h5>
+
+                <p>
+                    Red-footed boobies live across tropical oceans
+                    and return to islands to nest and raise their young.
+                </p>
+
+                <h5>Diet</h5>
+
+                <p>
+                    Their diet mainly consists of small fish and squid,
+                    which they catch by diving into the water.
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
 
    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
