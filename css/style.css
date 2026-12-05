@@ -417,3 +417,60 @@ section h2 {
 #sources {
     margin-top: 100px !important;
 }
+
+/* Conservation Section */
+.conservation-intro {
+    max-width: 850px;
+    margin-bottom: 25px;
+}
+
+.conservation-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+}
+
+.conservation-subheading {
+    margin-top: 35px;
+    margin-bottom: 25px;
+    font-family: 'Mystery Quest', cursive;
+}
+
+.conservation-topics h5 {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.conservation-topics p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Sources Section */
+.source-item p:first-child {
+    font-weight: normal;
+}
+
+.source-item p:nth-child(2) {
+    font-size: 0.9rem;
+}
+
+.source-item a {
+    color: #087e78;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.source-item a:hover {
+    text-decoration: underline;
+}
+
+.sources-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
