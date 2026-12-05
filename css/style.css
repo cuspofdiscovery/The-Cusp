@@ -703,3 +703,27 @@ section h2 {
     background-color: #003b46;
     color: white;
 }
+/* Wavy Travel Route Section */
+.travel-route-wave {
+    color: white;
+    background: linear-gradient(180deg, #087e78 0%, #58F1D1 100%);
+    padding: 30px 0;
+}
+
+.travel-route-wave h2 {
+    color: white;
+    text-align: center;
+}
+/* Wavy Contact Section */
+.travel-contact-wave {
+    color: white;
+    padding: 30px 0;
+}
+
+.travel-contact-wave h2 {
+    color: white;
+}
+
+.travel-contact-wave .contact-intro {
+    color: white;
+}
