@@ -359,3 +359,61 @@ section h2 {
 .modal .modal-footer {
     border-top: none;
 }
+/* Biodiversity Page Navigation */
+
+.biodiversity-navigation {
+    position: sticky;
+    top: 65px;
+    z-index: 1020;
+    background-color: transparent;
+    padding: 8px 0;
+    width: 100%;
+}
+
+.biodiversity-nav-link {
+    background: none;
+    border: none;
+    padding: 6px 2px;
+    color: #087e78;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Sniglet', cursive;
+    cursor: pointer;
+}
+
+.biodiversity-nav-link:hover {
+    color: #003b46;
+    text-decoration: underline;
+}
+
+.nav-divider {
+    color: #9aaaa7;
+}
+
+.biodiversity-navigation .dropdown-menu {
+    border-radius: 10px;
+    border: 1px solid #dce8e5;
+    padding: 8px;
+}
+
+.biodiversity-navigation .dropdown-item {
+    border-radius: 6px;
+    padding: 9px 12px;
+}
+/* Keep section headings visible when navigating */
+
+#overview,
+#animals,
+#plants,
+#conservation,
+#sources {
+    scroll-margin-top: 100px;
+}
+/* Biodiversity lower sections */
+#conservation {
+    margin-top: 100px !important;
+}
+
+#sources {
+    margin-top: 100px !important;
+}
