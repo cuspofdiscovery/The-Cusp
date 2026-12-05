@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Mystery+Quest&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
-</head>
+    <link href="https://fonts.googleapis.com/css2?family=Mystery+Quest&family=Sniglet:wght@400;600;800&display=swap" rel="stylesheet">
+    </head>
 
 
 
@@ -58,7 +58,252 @@
         </div>
     </div>
 
+<!-- Book Trip Button -->
+<section class="container text-center travel-booking">
+    <a href="#contact" class="btn travel-book-btn">
+        Book Trip Now
+    </a>
+</section>
 
+
+<!-- Meet Our Guides -->
+<section class="container travel-guides">
+
+    <h2 class="mb-4">Meet our Guides</h2>
+
+    <div class="row justify-content-center g-4">
+
+        <!-- Guide 1 -->
+        <div class="col-md-4 text-center">
+            <img src="images/guide-1.jpg"
+                 alt="Travel guide"
+                 class="guide-image">
+
+            <h5 class="mt-3">Thomas</h5>
+
+            <div class="guide-description">
+                The Navigator<br>
+                Routes & Exploration<br>
+                Responsible for planning the journey and finding the way around the island.
+            </div>
+        </div>
+
+        <!-- Guide 2 -->
+        <div class="col-md-4 text-center">
+            <img src="images/vick.jpg"
+                 alt="Travel guide"
+                 class="guide-image">
+
+            <h5 class="mt-3">Vick</h5>
+
+            <div class="guide-description">
+                The Naturalist<br>
+                Wildlife & Biodiversity<br>
+                Knows the island's fascinating wildlife, plants and natural habitats.
+            </div>
+        </div>
+
+        <!-- Guide 3 -->
+        <div class="col-md-4 text-center">
+            <img src="images/fatima.jpg"
+                 alt="Travel guide"
+                 class="guide-image">
+
+            <h5 class="mt-3">Fatima</h5>
+
+            <div class="guide-description">
+                The Storyteller<br>
+                History & Discovery<br>
+                Brings Clipperton's history and remarkable stories to life.
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- Route Map -->
+<section class="container travel-route">
+
+    <h2 class="mb-4">Route Map</h2>
+
+    <div id="routeGlobe"></div>
+
+    <div id="globeInfo">
+        Click on a glowing marker to explore the locations.
+    </div>
+
+</section>
+
+<!-- Frequently Asked Questions -->
+<section class="container travel-faq" id="faq">
+
+    <h2 class="mb-4">Frequently Asked Questions</h2>
+
+    <p class="faq-intro">
+        Have questions about our Clipperton Island expedition?
+        Find out more before you begin your adventure!
+    </p>
+
+    <div class="accordion" id="travelFAQ">
+
+        <!-- Question 1 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqOne">
+                    Can I really book a trip to Clipperton Island?
+                </button>
+            </h2>
+            <div id="faqOne"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#travelFAQ">
+                <div class="accordion-body">
+                    The expedition featured on this website is an
+                    educational travel concept created to introduce
+                    visitors to Clipperton Island.
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqTwo">
+                    Where does the journey begin?
+                </button>
+            </h2>
+            <div id="faqTwo"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#travelFAQ">
+                <div class="accordion-body">
+                    Our imagined expedition begins in Ireland.
+                    Mexico is included on the route map as a
+                    geographical reference near Clipperton Island.
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqThree">
+                    What can I discover on the island?
+                </button>
+            </h2>
+            <div id="faqThree"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#travelFAQ">
+                <div class="accordion-body">
+                    Discover fascinating seabirds, crabs, tropical
+                    vegetation and the unique marine environment
+                    surrounding Clipperton Island.
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqFour">
+                    Will we have guides during the expedition?
+                </button>
+            </h2>
+            <div id="faqFour"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#travelFAQ">
+                <div class="accordion-body">
+                    Absolutely! Our imagined expedition features
+                    three guides specialising in exploration,
+                    wildlife and the island's history.
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqFive">
+                    What should I bring?
+                </button>
+            </h2>
+            <div id="faqFive"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#travelFAQ">
+                <div class="accordion-body">
+                    For our imagined adventure, pack comfortable
+                    clothing, sun protection, a reusable water bottle
+                    and a camera to capture your discoveries!
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- Contact Section -->
+<section class="container travel-contact" id="contact">
+
+    <h2 class="mb-3">Have Any More Questions?</h2>
+
+    <p class="contact-intro">
+        We'd love to hear from you! If you have any questions
+        about our Clipperton Island expedition, get in touch
+        using the form below.
+    </p>
+
+    <div class="contact-form">
+
+        <form>
+
+            <div class="mb-3">
+                <label for="contactName" class="form-label">Your Name</label>
+                <input type="text"
+                       class="form-control"
+                       id="contactName"
+                       placeholder="Enter your name">
+            </div>
+
+            <div class="mb-3">
+                <label for="contactEmail" class="form-label">Email Address</label>
+                <input type="email"
+                       class="form-control"
+                       id="contactEmail"
+                       placeholder="Enter your email address">
+            </div>
+
+            <div class="mb-3">
+                <label for="contactMessage" class="form-label">Your Message</label>
+                <textarea class="form-control"
+                          id="contactMessage"
+                          rows="5"
+                          placeholder="What would you like to ask us?"></textarea>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn contact-submit">
+                    Send Message
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
 <footer class="py-4 mt-4">
     <ul class="nav justify-content-center pb-3 mb-3 border-bottom">
         <li class="nav-item"><a href="index.html" class="nav-link px-2 text-muted">Home</a></li>
@@ -71,10 +316,11 @@
 </footer>
     
     
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
-   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-    <script src="js/script.js"></script>
-    
+<script src="https://unpkg.com/globe.gl"></script>
+
+<script src="js/script.js"></script>
+
 </body>
 </html>
