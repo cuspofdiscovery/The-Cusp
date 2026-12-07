@@ -930,7 +930,7 @@ border-radius: 8px;
 cursor: pointer;
 }
 .shopping-cart button:hover:not(:disabled) {
-opacity: 0.7;
+opacity: 1;
 }
 #merch-filters {
     gap: 10px;
