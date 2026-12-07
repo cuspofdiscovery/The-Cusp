@@ -163,3 +163,28 @@ function updateCart() {
 }
 
 document.addEventListener("DOMContentLoaded", updateCart);
+
+const filterButtons = document.querySelectorAll("#merch-filters [data-filter]");
+const productColumns = document.querySelectorAll(
+    ".merchandise-section .row > [data-category]"
+);
+
+filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        const selectedCategory = button.dataset.filter;
+
+        productColumns.forEach(column => {
+            const shouldShow = selectedCategory === "all" ||
+                column.dataset.category === selectedCategory;
+
+            column.classList.toggle("d-none", !shouldShow);
+        });
+
+        filterButtons.forEach(filterButton => {
+            const isSelected = filterButton === button;
+
+            filterButton.classList.toggle("active", isSelected);
+            filterButton.setAttribute("aria-pressed", String(isSelected));
+        });
+    });
+});
