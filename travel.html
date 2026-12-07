@@ -49,7 +49,7 @@
     </nav>
 
     <div class="pagehead"
-    style="background-image: url(images/boat.jpg);">
+    style="background-image: url(images/boat2.jpg);">
         <div class="color-overlay d-flex justify-content-center align-items-center">
             <div class="text-center text-white">
                 <h1 class="display-1 ">Travel</h1>
@@ -123,15 +123,42 @@
 </section>
 <!-- Route Map -->
 <section class="map-container travel-route-wave">
-    <div class="container travel-route">
-        <h2 class="mb-4">Route Map</h2>
 
-        <div id="routeGlobe"></div>
+    <div class="container text-center">
+        <h2 class="display-4 mb-3">Explore the Route Map</h2>
+        <p>Click on a yellow marker to explore each location!</p>
+    </div>
 
-        <div id="globeInfo">
-            Click on a glowing marker to explore the locations.
+    <div class="travel-route-map">
+        <div class="route-map-image">
+
+            <img src="images/travel-route-background2.png"
+                 alt="Illustrated route to Clipperton Island"
+                 class="travel-route-image">
+
+            <!-- Clipperton Island -->
+            <button class="route-marker marker-clipperton"
+                    aria-label="Clipperton Island"
+                    data-location="clipperton"></button>
+
+            <!-- Mexico -->
+            <button class="route-marker marker-mexico"
+                    aria-label="Mexico"
+                    data-location="mexico"></button>
+
+            <!-- Ireland -->
+            <button class="route-marker marker-ireland"
+                    aria-label="Ireland"
+                    data-location="ireland"></button>
+
+            <!-- Southeast Asia -->
+            <button class="route-marker marker-asia"
+                    aria-label="Southeast Asia"
+                    data-location="asia"></button>
+
         </div>
     </div>
+
 </section>
 
 <!-- Frequently Asked Questions -->
@@ -302,10 +329,8 @@
     
     
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-
-<script src="https://unpkg.com/globe.gl"></script>
-
 <script src="js/script.js"></script>
+<script src="js/route-map.js"></script>
 
 </body>
 </html>
