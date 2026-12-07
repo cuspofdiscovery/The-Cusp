@@ -1185,5 +1185,56 @@ section h2 {
   cursor: pointer;
 }
 .shopping-cart button:hover:not(:disabled) {
-  opacity: 0.7;
+opacity: 1;
+}
+#merch-filters {
+    gap: 10px;
+    flex-wrap: wrap;
+}
+#merch-filters .nav-link {
+    min-width: 90px;
+    padding: 8px 18px;
+    border: 1px solid #2ee6c5;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #003b46;
+    font-weight: 600;
+    text-align: center;
+}
+
+#merch-filters .nav-link:hover {
+    background-color: #e7f4f1;
+}
+
+#merch-filters .nav-link.active {
+    background-color: #2ee6c5;
+    color: #003b46;
+}
+
+#merch-filters .nav-link:focus-visible {
+    outline: 2px solid #2ee6c5;
+    outline-offset: 3px;
+}
+
+/* css for the items buttons */
+.merchcard button {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #087e78;
+    color: white;
+    font-family: 'Sniglet', cursive;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.merchcard button:hover,
+.merchcard button:focus-visible {
+    background-color: #003b46;
+}
+
+.merchcard button:focus-visible {
+    outline: 2px solid #003b46;
+    outline-offset: 3px;
 }
