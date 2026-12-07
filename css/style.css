@@ -960,3 +960,26 @@ opacity: 1;
     outline: 2px solid #2ee6c5;
     outline-offset: 3px;
 }
+
+/* css for the items buttons */
+.merchcard button {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #087e78;
+    color: white;
+    font-family: 'Sniglet', cursive;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.merchcard button:hover,
+.merchcard button:focus-visible {
+    background-color: #003b46;
+}
+
+.merchcard button:focus-visible {
+    outline: 2px solid #003b46;
+    outline-offset: 3px;
+}
