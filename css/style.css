@@ -792,9 +792,6 @@ flex: 1;
 font-weight: bold;
 margin-bottom: 12px;
 }
-.merchbody p{
-font-size: 0.9rem;
-}
 .merchbody .merchprice {
 font-size: 1.2rem;
 font-weight: bold;
@@ -818,7 +815,8 @@ width: 100%;
 padding: 0;
 margin: 0;
 }
-/Cart/
+
+/* Cart */
 .cart-icon {
 border: none;
 background: transparent;
@@ -961,7 +959,7 @@ opacity: 1;
     outline-offset: 3px;
 }
 
-/* css for the items buttons */
+/* css for the merch items buttons */
 .merchcard button {
     width: 100%;
     padding: 12px;
