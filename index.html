@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Mystery+Quest&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" alt="cart icon" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 
@@ -41,6 +42,14 @@
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="merchandise.html">Merchandise</a>
+                        </li>
+                        <li>
+                            <button class="cart-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#shoppingCart"
+                                    aria-label="Open shopping cart" aria-controls="shoppingCart">
+                                <i class="bi bi-cart3"></i>
+                                <span id="cart-count">0</span>
+
+                            </button>
                         </li>
                     </ul>
                 </div>
@@ -160,206 +169,212 @@
 
 
     <div class="wildlife-container">
-    <div class="text-center py-5">
-        <h2 class="display-4 m-0 text-white">Explore Wildlife</h2>
-        <p class=" m-0 text-white">Click to find out more about the unique species that call Clipperton home.</p>
-    </div>
-
-    <div id="carouselDesktop" class="carousel slide px-5 d-none d-md-block" data-bs-ride="false">
-        <div class="carousel-inner">
-
-            <!-- Desktop Slide 1 -->
-            <div class="carousel-item active">
-                <div class="row row-cols-1 row-cols-md-3 g-4">
-
-                    <div class="col">
-                        <a href="#">
-                            <div class="card index-card h-100">
-                                <img src="images/rainbow_wrass.png" class="card-img-top" alt="Rainbow Wrasse">
-                                <div class="card-body">
-                                    <h5 class="card-title">Rainbow Wrasse</h5>
-                                    <p class="card-text">Thalassoma robertsoni</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div class="col">
-                        <a href="#">
-                            <div class="card index-card h-100">
-                                <img src="images/masked_booby.jpg" class="card-img-top" alt="Masked Booby">
-                                <div class="card-body">
-                                    <h5 class="card-title">Masked Booby</h5>
-                                    <p class="card-text">Sula dactylatra</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div class="col">
-                        <a href="#">
-                            <div class="card index-card h-100">
-                                <img src="images/clipperton_crab.png" class="card-img-top" alt="Clipperton Crab">
-                                <div class="card-body">
-                                    <h5 class="card-title">Clipperton Crab</h5>
-                                    <p class="card-text">Johngarthia oceanica</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Desktop Slide 2 -->
-            <div class="carousel-item">
-                <div class="row row-cols-1 row-cols-md-3 g-4">
-
-                    <div class="col">
-                        <a href="#">
-                            <div class="card index-card h-100">
-                                <img src="images/frigatebird.jpg" class="card-img-top" alt="Frigate Bird">
-                                <div class="card-body">
-                                    <h5 class="card-title">Frigate Bird</h5>
-                                    <p class="card-text">Fregata magnificens</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div class="col">
-                        <a href="#">
-                            <div class="card index-card h-100">
-                                <img src="images/copper_skink.jpg" class="card-img-top" alt="Copper-tailed Skink">
-                                <div class="card-body">
-                                    <h5 class="card-title">Copper-tailed Skink</h5>
-                                    <p class="card-text">Ctenotus taeniolatus</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div class="col">
-                        <a href="#">
-                            <div class="card index-card h-100">
-                                <img src="images/cocos_booby.jpg" class="card-img-top" alt="Cocos Booby">
-                                <div class="card-body">
-                                    <h5 class="card-title">Cocos Booby</h5>
-                                    <p class="card-text">Sula brewsteri</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-
-                </div>
-            </div>
-
+        <div class="text-center py-5">
+            <h2 class="display-4 m-0 text-white">Explore Wildlife</h2>
+            <p class=" m-0 text-white">Click to find out more about the unique species that call Clipperton home.</p>
+            
         </div>
 
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDesktop" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselDesktop" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
-    </div>
+        <div id="carouselDesktop" class="carousel slide px-5 d-none d-md-block" data-bs-ride="false">
+            <div class="carousel-inner">
 
+                <!-- Desktop Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
 
-    <div id="carouselMobile" class="carousel slide px-5 d-block d-md-none" data-bs-ride="false">
-        <div class="carousel-inner">
-            <!-- Mobile Slide 1 -->
-            <div class="carousel-item active">
-                <a href="#">
-                    <div class="card h-100">
-                        <img src="images/rainbow_wrass.png" class="card-img-top" alt="Rainbow Wrasse">
-                        <div class="card-body">
-                            <h5 class="card-title">Rainbow Wrasse</h5>
-                            <p class="card-text">Thalassoma robertsoni</p>
+                        <div class="col">
+                            <a href="#">
+                                <div class="card index-card h-100">
+                                    <img src="images/rainbow_wrass.png" class="card-img-top" alt="Rainbow Wrasse">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Rainbow Wrasse</h5>
+                                        <p class="card-text">Thalassoma robertsoni</p>
+                                    </div>
+                                </div>
+                            </a>
                         </div>
+
+                        <div class="col">
+                            <a href="#">
+                                <div class="card index-card h-100">
+                                    <img src="images/masked_booby.jpg" class="card-img-top" alt="Masked Booby">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Masked Booby</h5>
+                                        <p class="card-text">Sula dactylatra</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col">
+                            <a href="#">
+                                <div class="card index-card h-100">
+                                    <img src="images/clipperton_crab.png" class="card-img-top" alt="Clipperton Crab">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Clipperton Crab</h5>
+                                        <p class="card-text">Johngarthia oceanica</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
                     </div>
-                </a>
+                </div>
+
+                <!-- Desktop Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                        <div class="col">
+                            <a href="#">
+                                <div class="card index-card h-100">
+                                    <img src="images/frigatebird.jpg" class="card-img-top" alt="Frigate Bird">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Frigate Bird</h5>
+                                        <p class="card-text">Fregata magnificens</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col">
+                            <a href="#">
+                                <div class="card index-card h-100">
+                                    <img src="images/copper_skink.jpg" class="card-img-top" alt="Copper-tailed Skink">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Copper-tailed Skink</h5>
+                                        <p class="card-text">Ctenotus taeniolatus</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col">
+                            <a href="#">
+                                <div class="card index-card h-100">
+                                    <img src="images/cocos_booby.jpg" class="card-img-top" alt="Cocos Booby">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Cocos Booby</h5>
+                                        <p class="card-text">Sula brewsteri</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
             </div>
 
-            <!-- Mobile Slide 2 -->
-            <div class="carousel-item">
-                <a href="#">
-                    <div class="card h-100">
-                        <img src="images/masked_booby.jpg" class="card-img-top" alt="Masked Booby">
-                        <div class="card-body">
-                            <h5 class="card-title">Masked Booby</h5>
-                            <p class="card-text">Sula dactylatra</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Mobile Slide 3 -->
-            <div class="carousel-item">
-                <a href="#">
-                    <div class="card h-100">
-                        <img src="images/clipperton_crab.png" class="card-img-top" alt="Clipperton Crab">
-                        <div class="card-body">
-                            <h5 class="card-title">Clipperton Crab</h5>
-                            <p class="card-text">Johngarthia oceanica</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Mobile Slide 4 -->
-            <div class="carousel-item">
-                <a href="#">
-                    <div class="card h-100">
-                        <img src="images/frigatebird.jpg" class="card-img-top" alt="Frigate Bird">
-                        <div class="card-body">
-                            <h5 class="card-title">Frigate Bird</h5>
-                            <p class="card-text">Fregata magnificens</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Mobile Slide 5 -->
-            <div class="carousel-item">
-                <a href="#">
-                    <div class="card h-100">
-                        <img src="images/copper_skink.jpg" class="card-img-top" alt="Copper-tailed Skink">
-                        <div class="card-body">
-                            <h5 class="card-title">Copper-tailed Skink</h5>
-                            <p class="card-text">Ctenotus taeniolatus</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Mobile Slide 6 -->
-            <div class="carousel-item">
-                <a href="#">
-                    <div class="card h-100">
-                        <img src="images/cocos_booby.jpg" class="card-img-top" alt="Cocos Booby">
-                        <div class="card-body">
-                            <h5 class="card-title">Cocos Booby</h5>
-                            <p class="card-text">Sula brewsteri</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselDesktop" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselDesktop" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
         </div>
+        
 
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselMobile" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselMobile" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
+
+        <div id="carouselMobile" class="carousel slide px-5 d-block d-md-none" data-bs-ride="false">
+            <div class="carousel-inner">
+                <!-- Mobile Slide 1 -->
+                <div class="carousel-item active">
+                    <a href="#">
+                        <div class="card h-100">
+                            <img src="images/rainbow_wrass.png" class="card-img-top" alt="Rainbow Wrasse">
+                            <div class="card-body">
+                                <h5 class="card-title">Rainbow Wrasse</h5>
+                                <p class="card-text">Thalassoma robertsoni</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Mobile Slide 2 -->
+                <div class="carousel-item">
+                    <a href="#">
+                        <div class="card h-100">
+                            <img src="images/masked_booby.jpg" class="card-img-top" alt="Masked Booby">
+                            <div class="card-body">
+                                <h5 class="card-title">Masked Booby</h5>
+                                <p class="card-text">Sula dactylatra</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Mobile Slide 3 -->
+                <div class="carousel-item">
+                    <a href="#">
+                        <div class="card h-100">
+                            <img src="images/clipperton_crab.png" class="card-img-top" alt="Clipperton Crab">
+                            <div class="card-body">
+                                <h5 class="card-title">Clipperton Crab</h5>
+                                <p class="card-text">Johngarthia oceanica</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Mobile Slide 4 -->
+                <div class="carousel-item">
+                    <a href="#">
+                        <div class="card h-100">
+                            <img src="images/frigatebird.jpg" class="card-img-top" alt="Frigate Bird">
+                            <div class="card-body">
+                                <h5 class="card-title">Frigate Bird</h5>
+                                <p class="card-text">Fregata magnificens</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Mobile Slide 5 -->
+                <div class="carousel-item">
+                    <a href="#">
+                        <div class="card h-100">
+                            <img src="images/copper_skink.jpg" class="card-img-top" alt="Copper-tailed Skink">
+                            <div class="card-body">
+                                <h5 class="card-title">Copper-tailed Skink</h5>
+                                <p class="card-text">Ctenotus taeniolatus</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Mobile Slide 6 -->
+                <div class="carousel-item">
+                    <a href="#">
+                        <div class="card h-100">
+                            <img src="images/cocos_booby.jpg" class="card-img-top" alt="Cocos Booby">
+                            <div class="card-body">
+                                <h5 class="card-title">Cocos Booby</h5>
+                                <p class="card-text">Sula brewsteri</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselMobile" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselMobile" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="text-center py-5">
+        <a href="biodiversity.html" class="btn btn-outline-info btn-lg rounded-pill">
+                    Explore Biodiversity
+        </a>
+        </div>
     </div>
-
-</div>
 
 <div class="container-fluid island-bio">
         <div class="row">
@@ -376,6 +391,68 @@
             </div>
         </div>
     </div>
+
+     <!-- Shopping Basket -->
+
+<div class="offcanvas offcanvas-end"
+     tabindex="-1"
+     id="shoppingCart"
+     aria-labelledby="shoppingCartLabel">
+
+    <div class="offcanvas-header">
+
+        <h2 id="shoppingCartLabel">Your Shopping Basket</h2>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+        </button>
+
+    </div>
+
+    <div class="offcanvas-body">
+
+        <div class="shopping-cart">
+
+            <!-- Selected Products -->
+
+            <ul id="cart-items"></ul>
+
+            <!-- Order Summary -->
+
+            <div class="cart-summary">
+
+                <h5>Order Summary</h5>
+
+                <p>
+                    Items: <span id="cart-quantity">0</span>
+                </p>
+
+                <p>
+                    <strong>
+                        Total: $<span id="cart-total">0.00</span>
+                    </strong>
+                </p>
+
+                <button type="button"
+                        class="checkout-button"
+                        disabled>
+                    Proceed to Checkout
+                </button>
+
+                <button type="button"
+                        data-bs-dismiss="offcanvas">
+                    Continue Shopping
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
 
      
 <footer class="py-4 mt-4">
