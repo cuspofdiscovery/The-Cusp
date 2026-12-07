@@ -206,7 +206,10 @@ footer {
             100.00% 97.09%);
 }
 
-
+.text-mute {
+    color: #1a9f96;
+    font-style: italic;
+}
 
 .timeline {
     position: relative;
@@ -219,7 +222,7 @@ footer {
     content: '';
     position: absolute;
     width: 6px;
-    background-color: rgb(195, 198, 201);
+    background-color: #a3afae;
     top: 0;
     bottom: 0;
     right: 90%;
@@ -230,7 +233,7 @@ footer {
     padding: 10px 40px;
     position: relative;
     background-color: inherit;
-    width: 50%;
+    width: 80%;
     left: 10%;
 }
 
