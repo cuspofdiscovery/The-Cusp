@@ -1,198 +1,472 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>The Cusp of Discovery</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Mystery+Quest&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" alt="cart icon" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-</head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mystery+Quest&family=Sniglet:wght@400;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      alt="cart icon"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
 
-
-
-<body>
+  <body>
     <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
-        <div class="container-fluid">
-            <a class="h2 navbar-brand" href="#">The Cusp of Discovery</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-                <div class="offcanvas-header">
-                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">The Cusp of Discovery</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                </div>
-                <div class="offcanvas-body">
-                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="biodiversity.html">Biodiversity</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="history.html">History</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="travel.html">Travel</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="merchandise.html">Merchandise</a>
-                        </li>
-                        <button class="cart-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#shoppingCart"
-                                    aria-label="Open shopping cart" aria-controls="shoppingCart">
-                                <i class="bi bi-cart3"></i>
-                                <span id="cart-count">0</span>
-
-                            </button>
-                    </ul>
-                </div>
-            </div>
+      <div class="container-fluid">
+        <a class="h2 navbar-brand" href="#">The Cusp of Discovery</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+              The Cusp of Discovery
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="biodiversity.html">Biodiversity</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="history.html"
+                  >History</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="travel.html">Travel</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="merchandise.html">Merchandise</a>
+              </li>
+              <button
+                class="cart-icon"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#shoppingCart"
+                aria-label="Open shopping cart"
+                aria-controls="shoppingCart"
+              >
+                <i class="bi bi-cart3"></i>
+                <span id="cart-count">0</span>
+              </button>
+            </ul>
+          </div>
         </div>
+      </div>
     </nav>
 
-
-    <div class="pagehead"
-    style="background-image: url(images/survivors.jpg);">
-        <div class="color-overlay d-flex justify-content-center align-items-center">
-            <div class="text-center text-white">
-                <h1 class="display-1 ">History</h1>
-                <p class="lead text-center">Explore the rich history of Clipperton Island</p>
-            </div>
+    <div class="pagehead" style="background-image: url(images/survivors.jpg)">
+      <div
+        class="color-overlay d-flex justify-content-center align-items-center"
+      >
+        <div class="text-center text-white">
+          <h1 class="display-1">History</h1>
+          <p class="lead text-center">
+            Explore the rich history of Clipperton Island
+          </p>
         </div>
+      </div>
     </div>
 
+    <div class="biodiversity-navigation">
 
-    <h1 class="text-center mt-5">Timeline of Clipperton Island</h1>
-    
-    <div class="timeline">
-        <div class="facts_container">
-            <div class="facts_content">
-                <h2>Pre-Contact Era</h2>
-                <p class="text-mute">1700</p>
-                <p>Clipperton Island, a remote coral atoll in the eastern Pacific, remained uninhabited and uncharted for most of human history. Its isolation, lack of fresh water, and hostile environment prevented any sustained indigenous settlement, leaving the island in a pristine, untouched state prior to European awareness.</p>
-                <img src="images/clipperton_sketch.jpg" alt="Sketch of Clipperton island" class="timeline-image">
-            </div>
+    <div class="container">
+        <div class="d-flex justify-content-end align-items-center flex-wrap gap-3">
+
+            <a href="#timeline" class="biodiversity-nav-link">
+                Timeline
+            </a>
+
+            <span class="nav-divider">|</span>
+
+            <a href="#maps" class="biodiversity-nav-link">
+                Maps
+            </a>
+
+            <span class="nav-divider">|</span>
+
+            <a href="#stamps" class="biodiversity-nav-link">
+                Stamps
+            </a>
+
+            <span class="nav-divider">|</span>
+
+            <a href="#sources" class="biodiversity-nav-link">
+                Further Reading
+            </a>
+
             
         </div>
-
-        <div class="facts_container">
-            <div class="facts_content">
-                <h2>Pirate Refuge</h2>
-                <p class="text-mute">1711-1855</p>
-                <p>English pirate John Clipperton used the atoll as a hideout and base of operations in the early 18th century, lending the island his name. Following this brief notoriety, the island returned to obscurity, visited only occasionally by passing ships and remaining otherwise unclaimed by any sovereign power.</p>
-            </div>
-        </div>
-
-        <div class="facts_container">
-            <div class="facts_content">
-                <h2>French Annexation</h2>
-                <p class="text-mute">1855 – 1897</p>
-                <p>France formally annexed Clipperton Island in 1855, asserting sovereignty over the uninhabited atoll during an era of active Pacific imperial expansion. The claim went largely uncontested for several decades, though the island attracted little administrative attention or permanent settlement during this period.</p>
-            </div>
-        </div>
-
-        <div class="facts_container">
-            <div class="facts_content">
-                <h2>Mexican Occupation</h2>
-                <p class="text-mute">1897 – 1935</p>
-                <p>Mexico seized Clipperton Island in 1897, establishing a small garrison and settlement to support a guano mining operation. The occupation proved disastrous: supply lines collapsed during the Mexican Revolution, and by 1917 the remaining inhabitants — largely women and children — endured extreme deprivation before rescue. Deprived of resupply ships, the isolated colonists suffered from scurvy and starvation, and the remaining men—including leader Ramón Arnaud—drowned at sea during a desperate rowboat trip after a hurricane struck. Left as the sole adult man, the previously reclusive lighthouse-keeper Victoriano Álvarez gathered the colony's weapons, declared himself "king," and subjected the remaining women and children to nearly two years of abuse, violence, and terror until Tirza Randon and Alicia Rovira Arnaud killed him in July 1917—moments before the U.S. gunboat USS Yorktown arrived and rescued the eleven surviving women and children.</p>
-            </div>
-        </div>
-
-        <div class="facts_container">
-            <div class="facts_content">
-                <h2>French Territory</h2>
-                <p class="text-mute">1935 – present</p>
-                <p>France formally took possession of Clipperton Island in 1935 following the arbitration award, and it remains an uninhabited French overseas state private domain under the direct authority of the French government. Periodic visits by French naval vessels and scientific expeditions maintain the territorial claim, while the island's exclusive economic zone holds significance for maritime and fishery rights in the eastern Pacific</p>
-            </div>
-        </div>
-        
+    </div>
     </div>
 
-     <!-- Shopping Basket -->
+    <h1 class="text-center mt-5">Timeline of Clipperton Island</h1>
+    <p class="text-center mb-5">
+      A chronological overview of key events in the history of Clipperton
+      Island.
+    </p>
 
-<div class="offcanvas offcanvas-end"
-     tabindex="-1"
-     id="shoppingCart"
-     aria-labelledby="shoppingCartLabel">
+    <div class="timeline" id="timeline">
+      <div class="facts_container">
+        <div class="facts_content">
+          <h2>Pre-Contact Era</h2>
+          <p class="text-mute">1700</p>
+          <p>
+            Clipperton Island, a remote coral atoll in the eastern Pacific,
+            remained uninhabited and uncharted for most of human history. Its
+            isolation, lack of fresh water, and hostile environment prevented
+            any sustained indigenous settlement, leaving the island in a
+            pristine, untouched state prior to European awareness.
+          </p>
+          <img
+            src="images/clipperton_sketch.jpg"
+            alt="Sketch of Clipperton island"
+            class="timeline-image"
+          />
+        </div>
+      </div>
 
-    <div class="offcanvas-header">
+      <div class="facts_container">
+        <div class="facts_content">
+          <h2>Pirate Refuge</h2>
+          <p class="text-mute">1711-1855</p>
+          <p>
+            English pirate John Clipperton used the atoll as a hideout and base
+            of operations in the early 18th century, lending the island his
+            name. Following this brief notoriety, the island returned to
+            obscurity, visited only occasionally by passing ships and remaining
+            otherwise unclaimed by any sovereign power.
+          </p>
+          <img
+            src="images/john_clipperton.jfif"
+            alt="Sketch of Clipperton island"
+            class="timeline-image"
+          />
+        </div>
+      </div>
 
+      <div class="facts_container">
+        <div class="facts_content">
+          <h2>French Annexation</h2>
+          <p class="text-mute">1855 – 1897</p>
+          <p>
+            France formally annexed Clipperton Island in 1855, asserting
+            sovereignty over the uninhabited atoll during an era of active
+            Pacific imperial expansion. The claim went largely uncontested for
+            several decades, though the island attracted little administrative
+            attention or permanent settlement during this period.
+          </p>
+          <img
+            src="images/french.jpg"
+            alt="French explorers on Clipperton Island"
+            class="timeline-image"
+          />
+        </div>
+      </div>
+
+      <div class="facts_container">
+        <div class="facts_content">
+          <h2>Mexican Occupation and the Mad King of Clipperton</h2>
+          <p class="text-mute">1897 – 1935</p>
+          <p>
+            Mexico seized Clipperton Island in 1897, establishing a small
+            garrison and settlement to support a guano mining operation. The
+            occupation proved disastrous: supply lines collapsed during the
+            Mexican Revolution, and by 1917 the remaining inhabitants — largely
+            women and children — endured extreme deprivation before rescue.
+            Deprived of resupply ships, the isolated colonists suffered from
+            scurvy and starvation, and the remaining men—including leader Ramón
+            Arnaud—drowned at sea during a desperate rowboat trip after a
+            hurricane struck. Left as the sole adult man, the previously
+            reclusive lighthouse-keeper Victoriano Álvarez gathered the colony's
+            weapons, declared himself "king," and subjected the remaining women
+            and children to nearly two years of abuse, violence, and terror
+            until Tirza Randon and Alicia Rovira Arnaud killed him in July
+            1917—moments before the U.S. gunboat USS Yorktown arrived and
+            rescued the eleven surviving women and children.
+          </p>
+          <img
+            src="images/victoriano.jpg"
+            alt="Victoriano Álvarez"
+            class="timeline-image"
+          />
+        </div>
+      </div>
+
+      <div class="facts_container">
+        <div class="facts_content">
+          <h2>French Territory</h2>
+          <p class="text-mute">1935 – present</p>
+          <p>
+            France formally took possession of Clipperton Island in 1935
+            following the arbitration award, and it remains an uninhabited
+            French overseas state private domain under the direct authority of
+            the French government. Periodic visits by French naval vessels and
+            scientific expeditions maintain the territorial claim, while the
+            island's exclusive economic zone holds significance for maritime and
+            fishery rights in the eastern Pacific.
+          </p>
+          <img
+            src="images/clipperton_exploration.jfif"
+            alt="Clipperton Island Research"
+            class="timeline-image"
+          />
+        </div>
+      </div>
+    </div>
+    
+    <section class="container my-5" id="maps">
+      <h2 class="mb-4">Clipperton Island Maps</h2>
+      <p>A collection of historical and modern maps of Clipperton Island.</p>
+      <div class="container text-center">
+        <div class="row">
+            <div class="col-12 col-md-6 p-2">
+              <img src="images/clipperton_map1.jpg" alt="Clipperton Island Map" class="img-fluid rounded">
+             </div>
+            <div class="col-12 col-md-6 p-2">
+                <img src="images/clipperton_map2.jpg" alt="Clipperton Island Map" class="img-fluid rounded" >
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12 col-md-6 p-2">
+              <img src="images/clipperton_map3.jpg" alt="Clipperton Island Map" class="img-fluid rounded">
+             </div>
+            <div class="col-12 col-md-6 p-2">
+                <img src="images/clipperton_map4.webp" alt="Clipperton Island Map" class="img-fluid rounded" >
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12 col-md-6 p-2">
+              <img src="images/clipperton_map5.jpg" alt="Clipperton Island Map" class="img-fluid rounded">
+             </div>
+            <div class="col-12 col-md-6 p-2">
+                <img src="images/clipperton_map6.jpg" alt="Clipperton Island Map" class="img-fluid rounded" >
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12 col-md-6 p-2">
+              <img src="images/clipperton_map7.jpg" alt="Clipperton Island Map" class="img-fluid rounded">
+             </div>
+            <div class="col-12 col-md-6 p-2">
+                <img src="images/clipperton_map8.jpg" alt="Clipperton Island Map" class="img-fluid rounded" >
+            </div>
+        </div>
+
+    </section>
+
+    <section class="container my-5" id="stamps">
+      <h2 class="mb-4">Clipperton Island Stamps</h2>
+      <p>In 1895, 200 sets of ten stamps, denominated in American currency, were issued by W. Frese and Company, acting as agents of Oceanic Phosphate. The set's six similar designs  pictured the atoll surrounding the year "1895", as well as crawfish and birds - the Masked Boobies which abound there.</p>
+      <p>The other stamp featured is an anniversary stamp commemorating the discovery of the island.</p>
+      <div class="row">
+            <div class="col-md-7">
+              <img src="images/clipperton_stamps.jpg" alt="Clipperton Island Stamps" class="img-fluid rounded">
+             </div>
+            <div class="col-md-5">
+                <img src="images/clipperton_stamp.jpg" alt="Clipperton Island Stamp" class="img-fluid rounded" >
+            </div>
+        </div>
+      
+      
+      
+    </section>
+
+    <section class="container my-5" id="sources">
+      <h2 class="mb-4">Sources and Further Reading</h2>
+
+      <div class="row align-items-start g-5">
+        <!-- Sources Text -->
+        <div class="col-md-7">
+          <p class="mb-4">
+            The information on this page is based on historical records,
+            scientific research, and scholarly publications. For those
+            interested in exploring Clipperton Island's history and ecology
+            further, the following sources provide detailed insights and
+            analyses.
+          </p>
+
+          <div class="source-item mb-4">
+            <p class="mb-1">1897 Mexican Chart & Guano Records</p>
+            <p class="mb-2">
+              The clipperton-island discovery and charting archive.
+            </p>
+            <a
+              href="https://clipper-ton-island.com/the-discovery-of-clipperton-island/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the record
+            </a>
+          </div>
+
+          <div class="source-item mb-4">
+            <p class="mb-1">WWII Naval Operations</p>
+            <p class="mb-2">
+              recounts the secret 1944 U.S. Navy weather station mission
+              ("Island X") and early buccaneer lore tied to John Clipperton.
+            </p>
+            <a
+              href="https://www.usni.org/magazines/proceedings/1962/february/clipperton-operation"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the report
+            </a>
+          </div>
+
+          <div class="source-item">
+            <p class="mb-1">Country Reports: Clipperton Island</p>
+            <p class="mb-2">
+              From antiquity to the modern era — the historical eras, key
+              events, and narrative that shaped Clipperton Island.
+            </p>
+            <a
+              href="https://doi.org/10.4236/nr.2025.1613020"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              See the website
+            </a>
+          </div>
+        </div>
+
+        <!-- Sources Image -->
+        <div class="col-md-5">
+          <div class="sources-image">
+            <img
+              src="images/clipperton-research.jpg"
+              alt="Clipperton Island's natural landscape"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="text-center mt-5"></div>
+
+    <!-- Shopping Basket -->
+
+    <div
+      class="offcanvas offcanvas-end"
+      tabindex="-1"
+      id="shoppingCart"
+      aria-labelledby="shoppingCartLabel"
+    >
+      <div class="offcanvas-header">
         <h2 id="shoppingCartLabel">Your Shopping Basket</h2>
 
-        <button type="button"
-                class="btn-close"
-                data-bs-dismiss="offcanvas"
-                aria-label="Close">
-        </button>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
 
-    </div>
-
-    <div class="offcanvas-body">
-
+      <div class="offcanvas-body">
         <div class="shopping-cart">
+          <!-- Selected Products -->
 
-            <!-- Selected Products -->
+          <ul id="cart-items"></ul>
 
-            <ul id="cart-items"></ul>
+          <!-- Order Summary -->
 
-            <!-- Order Summary -->
+          <div class="cart-summary">
+            <h5>Order Summary</h5>
 
-            <div class="cart-summary">
+            <p>Items: <span id="cart-quantity">0</span></p>
 
-                <h5>Order Summary</h5>
+            <p>
+              <strong> Total: $<span id="cart-total">0.00</span> </strong>
+            </p>
 
-                <p>
-                    Items: <span id="cart-quantity">0</span>
-                </p>
+            <button type="button" class="checkout-button" disabled>
+              Proceed to Checkout
+            </button>
 
-                <p>
-                    <strong>
-                        Total: $<span id="cart-total">0.00</span>
-                    </strong>
-                </p>
-
-                <button type="button"
-                        class="checkout-button"
-                        disabled>
-                    Proceed to Checkout
-                </button>
-
-                <button type="button"
-                        data-bs-dismiss="offcanvas">
-                    Continue Shopping
-                </button>
-
-            </div>
-
+            <button type="button" data-bs-dismiss="offcanvas">
+              Continue Shopping
+            </button>
+          </div>
         </div>
-
+      </div>
     </div>
-
-</div>
-
 
     <footer class="py-4 mt-4">
-        <ul class="nav justify-content-center pb-3 mb-3 border-bottom">
-            <li class="nav-item"><a href="index.html" class="nav-link px-2 text-muted">Home</a></li>
-            <li class="nav-item"><a href="biodiversity.html" class="nav-link px-2 text-muted">Biodiversity</a></li>
-            <li class="nav-item"><a href="history.html" class="nav-link px-2 text-muted">History</a></li>
-            <li class="nav-item"><a href="travel.html" class="nav-link px-2 text-muted">Travel</a></li>
-            <li class="nav-item"><a href="merchandise.html" class="nav-link px-2 text-muted">Merchandise</a></li>
-        </ul>
-        <p class="text-center text-muted mb-0">&copy; 2026 The Cusp of Discovery. All rights reserved.</p>
+      <ul class="nav justify-content-center pb-3 mb-3 border-bottom">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link px-2 text-muted">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="biodiversity.html" class="nav-link px-2 text-muted"
+            >Biodiversity</a
+          >
+        </li>
+        <li class="nav-item">
+          <a href="history.html" class="nav-link px-2 text-muted">History</a>
+        </li>
+        <li class="nav-item">
+          <a href="travel.html" class="nav-link px-2 text-muted">Travel</a>
+        </li>
+        <li class="nav-item">
+          <a href="merchandise.html" class="nav-link px-2 text-muted"
+            >Merchandise</a
+          >
+        </li>
+      </ul>
+      <p class="text-center text-muted mb-0">
+        &copy; 2026 The Cusp of Discovery. All rights reserved.
+      </p>
     </footer>
-    
-    
 
-   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
     <script src="js/script.js"></script>
-    
-</body>
+  </body>
 </html>
