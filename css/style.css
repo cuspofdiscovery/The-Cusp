@@ -1044,12 +1044,12 @@ section h2 {
   flex-direction: column;
   flex: 1;
 }
+.merchbody p {
+    font-size: 1rem;
+}
 .merchbody h5 {
   font-weight: bold;
   margin-bottom: 12px;
-}
-.merchbody p {
-  font-size: 0.9rem;
 }
 .merchbody .merchprice {
   font-size: 1.2rem;
@@ -1074,12 +1074,14 @@ section h2 {
   padding: 0;
   margin: 0;
 }
-/Cart/ .cart-icon {
-  border: none;
-  background: transparent;
-  font-size: 24px;
-  cursor: pointer;
-  margin-left: 20px;
+
+/* Cart */
+.cart-icon {
+border: none;
+background: transparent;
+font-size: 24px;
+cursor: pointer;
+margin-left: 20px;
 }
 #cart-count {
   font-size: 14px;
@@ -1216,7 +1218,7 @@ opacity: 1;
     outline-offset: 3px;
 }
 
-/* css for the items buttons */
+/* css for the merch items buttons */
 .merchcard button {
     width: 100%;
     padding: 12px;

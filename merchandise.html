@@ -77,6 +77,7 @@
             Take a piece of Clipperton home with you.
         </p>
 
+        <!-- Filter section -->
         <div class="nav nav-pills mb-3" id="merch-filters"
             role="group" aria-label="Filter merchandise">
             <button class="nav-link active" type="button"
@@ -93,6 +94,8 @@
             </button>
         </div>
 
+
+        <!-- Merch items -->
         <div class="row g-4" >
 
             <div class="col-6 col-md-6" data-category="shirts">
@@ -112,13 +115,13 @@
 
             <div class="col-6 col-md-6" data-category="shirts">
                 <div class="merchcard">
-                    <img src="images/boobies_shirt.jpg" alt="Boobies tshirt" style="width:100%">
+                    <img src="images/crab_tshirt.jpg" alt="Clipperton crab" style="width:100%">
 
                     <div class="merchbody">
                         <h5>Hermit Crab T-shirt</h5>
                         <p>	A tee inspired by the hermit crabs that scuttle along Clipperton’s shore.</p>
                         <p class="merchprice">$24.99</p>
-                        <button onclick="addToCart('Hermit Crab T-shirt', 24.99, 'images/boobies_shirt.jpg')">
+                        <button onclick="addToCart('Hermit Crab T-shirt', 24.99, 'images/crab_tshirt.jpg')">
                             Add to Cart
                         </button>
                     </div>
@@ -128,13 +131,13 @@
 
             <div class="col-6 col-md-6" data-category="other">
                 <div class="merchcard">
-                    <img src="images/boobies_shirt.jpg" alt="Boobies tshirt" style="width:100%">
+                    <img src="images/blank-black-hoodie.jpg" alt="The Cusp of Discovery Hoodie" style="width:100%">
 
                     <div class="merchbody">
                         <h5>The Cusp of Discovery Hoodie</h5>
                         <p>	A cosy hoodie celebrating Clipperton Island and the stories behind The Cusp of Discovery.</p>
                         <p class="merchprice">$39.99</p>
-                        <button onclick="addToCart('The Cusp of Discovery Hoodie', 39.99, 'images/boobies_shirt.jpg')">
+                        <button onclick="addToCart('The Cusp of Discovery Hoodie', 39.99, 'images/blank-black-hoodie.jpg')">
                             Add to Cart
                         </button>
                     </div>
@@ -142,15 +145,17 @@
                 </div>
             </div>
 
+            <!--Yes-->
+
             <div class="col-6 col-md-6" data-category="other">
                 <div class="merchcard">
-                    <img src="images/boobies_shirt.jpg" alt="Boobies tshirt" style="width:100%">
+                    <img src="images/boobies_mug.jpg" alt="Boobies mug" style="width:100%">
 
                     <div class="merchbody">
                         <h5>Boobies mug</h5>
                         <p>	Bring a bit of Clipperton to your morning brew with a mug inspired by the island’s booby seabirds.</p>
                         <p class="merchprice">$9.99</p>
-                        <button onclick="addToCart('Boobies mug', 9.99, 'images/boobies_shirt.jpg')">
+                        <button onclick="addToCart('Boobies mug', 9.99, 'images/boobies_mug.jpg')">
                             Add to Cart
                         </button>                    
                     </div>
@@ -184,11 +189,7 @@
 
         <div class="shopping-cart">
 
-            <!-- Selected Products -->
-
             <ul id="cart-items"></ul>
-
-            <!-- Order Summary -->
 
             <div class="cart-summary">
 
@@ -222,6 +223,84 @@
     </div>
 
 </div>
+
+<section class="container my-5" aria-labelledby="shopFaqHeading">
+    <h2 class="mb-4" id="shopFaqHeading">Frequently Asked Questions</h2>
+
+    <div class="accordion" id="shopFaqAccordion">
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#shopFaqProducts"
+                    aria-expanded="false" aria-controls="shopFaqProducts">
+                    What kind of merchandise is available?
+                </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="shopFaqProducts"
+                data-bs-parent="#shopFaqAccordion">
+                <div class="accordion-body">
+                    The Cusp of Discovery collection includes T-shirts, a hoodie
+                    and a mug inspired by Clipperton Island. The Boobies and
+                    Hermit Crab designs feature wildlife from the island.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#shopFaqWildlife"
+                    aria-expanded="false" aria-controls="shopFaqWildlife">
+                    Where can I learn more about the animals on the designs?
+                </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="shopFaqWildlife"
+                data-bs-parent="#shopFaqAccordion">
+                <div class="accordion-body">
+                    Visit our <a href="biodiversity.html">Biodiversity page</a>
+                    to learn about Clipperton’s seabirds, hermit crabs and
+                    other wildlife.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#shopFaqBasket"
+                    aria-expanded="false" aria-controls="shopFaqBasket">
+                    How can i add an item to my basket?
+                </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="shopFaqBasket"
+                data-bs-parent="#shopFaqAccordion">
+                <div class="accordion-body">
+                    Select <strong>Add to Cart</strong> on any product, then
+                    click the basket icon to review your items. You can change
+                    quantities or remove items before checking your total.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#shopFaqOrders"
+                    aria-expanded="false" aria-controls="shopFaqOrders">
+                    Can I place an order or have items delivered?
+                </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="shopFaqOrders"
+                data-bs-parent="#shopFaqAccordion">
+                <div class="accordion-body">
+                    This is a demo shop for The Cusp of Discovery. You can browse
+                    the collection, try the basket and see your total. Checkout,
+                    payments and delivery are currently unavailable.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 <footer class="py-4 mt-4">
     <ul class="nav justify-content-center pb-3 mb-3 border-bottom">
