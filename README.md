@@ -1,4 +1,7 @@
 # The-Cusp
+
+Visit the website here!: https://cuspofdiscovery.github.io/The-Cusp/index.html
+
 Group project for Project Management Module
 
 Team members: Fatima, Thomas, Vick
