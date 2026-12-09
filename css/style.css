@@ -1240,3 +1240,410 @@ opacity: 1;
     outline: 2px solid #003b46;
     outline-offset: 3px;
 }
+
+
+/* Travel Page */
+.travel-booking {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.travel-book-btn {
+    background: transparent;
+    color: #087e78;
+    border: 2px solid #087e78;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-family: 'Sniglet', cursive;
+    transition: all 0.3s ease;
+}
+
+.travel-book-btn:hover {
+    background-color: #194396;
+    border-color: #194396;
+    color: white;
+}
+
+.travel-guides {
+    padding-top: 25px;
+    padding-bottom: 70px;
+}
+
+.guide-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.guide-description {
+    font-size: 0.9rem;
+    max-width: 250px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+/* Travel Route Map */
+.travel-route {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+/* Travel FAQ Section */
+
+.travel-faq {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+
+.faq-intro {
+    margin-bottom: 25px;
+    max-width: 750px;
+}
+
+.travel-faq .accordion-item {
+    border: 1px solid #dce8e5;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.travel-faq .accordion-button {
+    background-color: #e8f8f5;
+    color: #003b46;
+    font-family: 'Sniglet', cursive;
+    font-weight: bold;
+    box-shadow: none;
+}
+
+.travel-faq .accordion-button:not(.collapsed) {
+    background-color: #2ee6c5;
+    color: #003b46;
+}
+
+.travel-faq .accordion-button:focus {
+    box-shadow: none;
+}
+
+.travel-faq .accordion-body {
+    background-color: white;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+/* Travel Contact Section */
+
+.travel-contact {
+    padding-top: 60px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+
+.contact-intro {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+    color: white;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.75);
+}
+
+.contact-form {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: #f5edda;
+    border-radius: 3px;
+    border: 1px solid #d8c9a9;
+    box-shadow: 3px 4px 12px rgba(0, 0, 0, 0.18);
+    text-align: left;
+}
+
+.contact-form .form-label {
+    font-family: 'Sniglet', cursive;
+    color: #003b46;
+}
+
+.contact-form .form-control {
+    background-color: #fffaf0;
+    border: 1px solid #cbbd9f;
+    border-radius: 3px;
+    padding: 11px;
+}
+
+.contact-form .form-control:focus {
+    border-color: #087e78;
+    box-shadow: 0 0 0 0.2rem rgba(8, 126, 120, 0.15);
+}
+
+.contact-submit {
+    background-color: #e8f8f5;
+    color: #003b46;
+    padding: 10px 30px;
+    border-radius: 3px;
+    font-family: 'Sniglet', cursive;
+}
+
+.contact-submit:hover {
+    background-color: #2ee6c5;
+    color: #003b46;
+}
+
+.contact-submit:hover {
+    background-color: #003b46;
+    color: white;
+}
+
+/* Wavy Travel Route Section */
+.travel-route-wave {
+    width: 100%;
+    min-height: 90vh;
+    color: white;
+    padding: 50px 0 80px;
+}
+
+/* Wavy Contact Section */
+.travel-contact-wave {
+    width: 100%;
+    color: white;
+    padding: 30px 0;
+    background-image:
+  
+        url("../images/old-map-texture.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* Travel Route Map Image */
+.travel-route-map {
+    max-width: 1300px;
+    width: 95%;
+    margin: 35px auto 0;
+}
+.travel-route-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.route-map-image {
+    position: relative;
+    width: 100%;
+}
+
+.route-marker {
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+  background: transparent;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 2;
+}
+
+.marker-clipperton {
+    left: 21.1%;
+    top: 57.3%;
+}
+
+.marker-mexico {
+    left: 40.1%;
+    top: 39.6%;
+}
+
+.marker-ireland {
+    left: 60.9%;
+    top: 27.6%;
+}
+
+.marker-asia {
+    left: 83.5%;
+    top: 45.3%;
+}
+
+.route-marker:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+.route-marker:hover {
+    background: rgba(255, 220, 0, 0.35);
+    box-shadow: 0 0 0 5px rgba(255, 220, 0, 0.5);
+    transform: translate(-50%, -50%) scale(1.2);
+}
+.route-map-info {
+    max-width: 700px;
+    margin: 25px auto 0;
+    padding: 18px 24px;
+    text-align: center;
+    color: white;
+    background: rgba(0, 59, 70, 0.65);
+    border-radius: 12px;
+}
+
+
+/* Travel Route Map Popup */
+
+.route-map-popup {
+    position: absolute;
+    width: 260px;
+    max-width: 85%;
+    background-color: white;
+    color: #222;
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+.route-map-popup[hidden] {
+    display: none;
+}
+
+.route-popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2ee6c5;
+    padding: 10px 18px;
+}
+
+.route-popup-header h3 {
+    font-family: 'Sniglet', cursive;
+    font-size: 1.4rem;
+    color: #001f4e;
+    margin: 0;
+}
+
+.route-popup-close {
+    background: none;
+    border: none;
+    color: #001f4e;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.route-popup-body {
+    padding: 18px 20px;
+}
+
+.route-popup-image {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.route-popup-body p {
+    color: #222;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+}
+/* Contact Form Feedback */
+
+.contact-feedback {
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.contact-feedback[hidden] {
+    display: none !important;
+}
+
+.contact-feedback.error {
+    background-color: #fff0ed;
+    color: #a83232;
+    border: 1px solid #f2c5bd;
+}
+
+.contact-feedback.success {
+    background-color: #d9f8ef;
+    color: #006b5d;
+    border: 1px solid #a6e5d5;
+}
+/* Contact Section Heading and Intro */
+
+.travel-contact-wave h2 {
+    color: white;
+    font-family: 'Mystery Quest', cursive;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.45);
+}
+
+.travel-contact-wave .contact-intro {
+    color: white;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Where To Next */
+.where-to-next {
+    background: transparent;
+    padding: 100px 20px 110px;
+    color: #003b46;
+}
+
+.where-to-next h2 {
+    font-family: 'Mystery Quest', cursive;
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.next-intro {
+    font-size: 1.05rem;
+    margin-bottom: 45px;
+}
+
+.next-illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 30px;
+}
+
+.next-illustration img {
+    width: 190px;
+    height: 230x;
+    object-fit: contain;
+    border-radius: 12px;
+    padding: 8px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.next-message {
+    font-family: 'Sniglet', cursive;
+    font-size: 1.15rem;
+    margin-bottom: 40px;
+}
+
+.next-links {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.next-links a {
+    color: #087e78;
+    text-decoration: none;
+    font-family: 'Sniglet', cursive;
+    font-size: 1.05rem;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+.next-links a:hover {
+    color: #194396;
+}
+
+.next-links span {
+    margin-left: 5px;
+}
